@@ -32,10 +32,7 @@ st.divider()
 # 2. MEMUAT MODEL SVM
 # ==========================================
 
-lokasi_model = os.path.join(
-    "hasil_klasifikasi_SVM",
-    "model_svm_HSV_GLCM.pkl"
-)
+lokasi_model = "model_svm_HSV_GLCM.pkl"
 
 if not os.path.exists(lokasi_model):
     st.error(
